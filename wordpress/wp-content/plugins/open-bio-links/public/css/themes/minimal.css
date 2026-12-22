@@ -1,0 +1,25 @@
+.obl-theme-minimal {
+    --obl-card: transparent;
+    --obl-border: transparent;
+    --obl-shadow: none;
+}
+
+.obl-theme-minimal .obl-links__item {
+    background: transparent;
+    color: var(--obl-fg);
+    border: 1px solid var(--obl-fg);
+}
+
+.obl-theme-minimal .obl-links__item:hover {
+    background: color-mix(in srgb, var(--obl-fg) 8%, transparent);
+    filter: none;
+}
+
+.obl-theme-minimal .obl-links__thumb,
+.obl-theme-minimal .obl-links__icon {
+    background: color-mix(in srgb, var(--obl-fg) 10%, transparent);
+}
+
+.obl-theme-minimal .obl-socials__link {
+    color: var(--obl-fg);
+}

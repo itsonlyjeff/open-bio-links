@@ -1,0 +1,401 @@
+# Copyright (C) 2026 Open Bio Links
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Open Bio Links 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: open-bio-links\n"
+
+msgid "Website"
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Instagram"
+msgstr ""
+
+msgid "Facebook"
+msgstr ""
+
+msgid "LinkedIn"
+msgstr ""
+
+msgid "YouTube"
+msgstr ""
+
+msgid "X"
+msgstr ""
+
+msgid "TikTok"
+msgstr ""
+
+msgid "WhatsApp"
+msgstr ""
+
+msgid "No links published yet."
+msgstr ""
+
+msgid "Bio Links"
+msgstr ""
+
+msgid "The organization bio page will appear here."
+msgstr ""
+
+msgid "Page slug"
+msgstr ""
+
+msgid "The public page is available at this path, for example /links."
+msgstr ""
+
+msgid "Homepage"
+msgstr ""
+
+msgid "Show the bio page as the site homepage"
+msgstr ""
+
+msgid "Public URL"
+msgstr ""
+
+msgid "Shortcode"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "You can also insert the Bio Links block in the editor."
+msgstr ""
+
+msgid "Save settings"
+msgstr ""
+
+msgid "Share this QR code so visitors can open the public bio page."
+msgstr ""
+
+msgid "Download SVG"
+msgstr ""
+
+msgid "Download PNG"
+msgstr ""
+
+msgid "Clicks are counted without storing IP addresses or user agents."
+msgstr ""
+
+msgid "Repeated clicks on the same link within one minute count once. Clicks older than two years are removed automatically."
+msgstr ""
+
+msgid "Last 7 days"
+msgstr ""
+
+msgid "Last 30 days"
+msgstr ""
+
+msgid "All time"
+msgstr ""
+
+msgid "Total clicks"
+msgstr ""
+
+msgid "Link"
+msgstr ""
+
+msgid "URL"
+msgstr ""
+
+msgid "Clicks"
+msgstr ""
+
+msgid "No links yet."
+msgstr ""
+
+msgid "Theme"
+msgstr ""
+
+msgid "Accent color"
+msgstr ""
+
+msgid "Background color"
+msgstr ""
+
+msgid "Save appearance"
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "Organization name"
+msgstr ""
+
+msgid "Bio"
+msgstr ""
+
+msgid "Logo"
+msgstr ""
+
+msgid "Choose logo"
+msgstr ""
+
+msgid "Remove logo"
+msgstr ""
+
+msgid "Social links"
+msgstr ""
+
+msgid "Leave a URL empty to hide that network."
+msgstr ""
+
+msgid "Save profile"
+msgstr ""
+
+msgid "Drag links to change their order. Disabled links stay saved but are hidden on the public page."
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Icon"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Add link"
+msgstr ""
+
+msgid "Save links"
+msgstr ""
+
+msgid "Manage the public link page for your organization."
+msgstr ""
+
+msgid "View public page"
+msgstr ""
+
+msgid "Changes saved."
+msgstr ""
+
+msgid "Use this logo"
+msgstr ""
+
+msgid "Copied"
+msgstr ""
+
+msgid "You do not have permission to access this page."
+msgstr ""
+
+msgid "Pretty permalinks are disabled. Enable them under Settings → Permalinks so the bio page URL works as expected."
+msgstr ""
+
+msgid "Links"
+msgstr ""
+
+msgid "Profile"
+msgstr ""
+
+msgid "Appearance"
+msgstr ""
+
+msgid "Statistics"
+msgstr ""
+
+msgid "QR code"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Show the organization bio links page."
+msgstr ""
+
+msgid "GitHub"
+msgstr ""
+
+msgid "Spotify"
+msgstr ""
+
+msgid "Pinterest"
+msgstr ""
+
+msgid "Telegram"
+msgstr ""
+
+msgid "Threads"
+msgstr ""
+
+msgid "Heart"
+msgstr ""
+
+msgid "Star"
+msgstr ""
+
+msgid "Calendar"
+msgstr ""
+
+msgid "Phone"
+msgstr ""
+
+msgid "Location"
+msgstr ""
+
+msgid "Shop"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Document"
+msgstr ""
+
+msgid "People"
+msgstr ""
+
+msgid "Camera"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Play"
+msgstr ""
+
+msgid "Gift"
+msgstr ""
+
+msgid "Home"
+msgstr ""
+
+msgid "Info"
+msgstr ""
+
+msgid "Chat"
+msgstr ""
+
+msgid "Ticket"
+msgstr ""
+
+msgid "Choose icon"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Social media"
+msgstr ""
+
+msgid "Other icons"
+msgstr ""
+
+msgid "No icon"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Dots"
+msgstr ""
+
+msgid "Grid"
+msgstr ""
+
+msgid "Diagonal"
+msgstr ""
+
+msgid "Waves"
+msgstr ""
+
+msgid "Plus"
+msgstr ""
+
+msgid "Morph"
+msgstr ""
+
+msgid "Background pattern"
+msgstr ""
+
+msgid "Drag links to change their order. Social media URLs get their logo automatically. For other links, choose an icon."
+msgstr ""
+
+msgid "Thumbnail"
+msgstr ""
+
+msgid "Choose thumbnail"
+msgstr ""
+
+msgid "Use this thumbnail"
+msgstr ""
+
+msgid "View on mobile"
+msgstr ""
+
+msgid "Featured"
+msgstr ""
+
+msgid "Subtitle"
+msgstr ""
+
+msgid "Show from"
+msgstr ""
+
+msgid "Show until"
+msgstr ""
+
+msgid "Announcement"
+msgstr ""
+
+msgid "Banner"
+msgstr ""
+
+msgid "Show an announcement banner on the public page"
+msgstr ""
+
+msgid "Banner text"
+msgstr ""
+
+msgid "Banner link"
+msgstr ""
+
+msgid "UTM tags"
+msgstr ""
+
+msgid "Add UTM tags to outgoing links"
+msgstr ""
+
+msgid "UTM source"
+msgstr ""
+
+msgid "Page views"
+msgstr ""
+
+msgid "Click-through rate"
+msgstr ""
+
+msgid "Export CSV"
+msgstr ""
+
+msgid "Sources"
+msgstr ""
+
+msgid "Source"
+msgstr ""
+
+msgid "No page views yet."
+msgstr ""
+
+msgid "Direct"
+msgstr ""
+
+msgid "Own website"
+msgstr ""
+
+msgid "Google"
+msgstr ""
+
+msgid "Bing"
+msgstr ""

@@ -1,0 +1,5 @@
+.obl-theme-light {
+    --obl-card: transparent;
+    --obl-border: transparent;
+    --obl-shadow: none;
+}

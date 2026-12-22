@@ -1,3 +1,6 @@
 .env
 .DS_Store
 Thumbs.db
+.idea/
+.cursor/
+.claude/

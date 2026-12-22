@@ -1,0 +1,57 @@
+.obl-page.obl-pattern-dots,
+.obl-pattern-card.obl-pattern-dots {
+    background-color: var(--obl-bg, #f4f6f8);
+    background-image: radial-gradient(color-mix(in srgb, var(--obl-accent, #1d4ed8) 34%, transparent) 1.3px, transparent 1.4px);
+    background-size: 18px 18px;
+}
+
+.obl-page.obl-pattern-grid,
+.obl-pattern-card.obl-pattern-grid {
+    background-color: var(--obl-bg, #f4f6f8);
+    background-image:
+        linear-gradient(color-mix(in srgb, var(--obl-accent, #1d4ed8) 18%, transparent) 1px, transparent 1px),
+        linear-gradient(90deg, color-mix(in srgb, var(--obl-accent, #1d4ed8) 18%, transparent) 1px, transparent 1px);
+    background-size: 22px 22px;
+}
+
+.obl-page.obl-pattern-diagonal,
+.obl-pattern-card.obl-pattern-diagonal {
+    background-color: var(--obl-bg, #f4f6f8);
+    background-image: repeating-linear-gradient(
+        -45deg,
+        color-mix(in srgb, var(--obl-accent, #1d4ed8) 16%, transparent) 0 8px,
+        transparent 8px 16px
+    );
+}
+
+.obl-page.obl-pattern-waves,
+.obl-pattern-card.obl-pattern-waves {
+    background-color: var(--obl-bg, #f4f6f8);
+    background-image: repeating-radial-gradient(
+        circle at 0 0,
+        transparent 0 10px,
+        color-mix(in srgb, var(--obl-accent, #1d4ed8) 16%, transparent) 10px 12px
+    );
+    background-size: 28px 28px;
+}
+
+.obl-page.obl-pattern-plus,
+.obl-pattern-card.obl-pattern-plus {
+    background-color: var(--obl-bg, #f4f6f8);
+    background-image:
+        linear-gradient(color-mix(in srgb, var(--obl-accent, #1d4ed8) 22%, transparent) 2px, transparent 2px),
+        linear-gradient(90deg, color-mix(in srgb, var(--obl-accent, #1d4ed8) 22%, transparent) 2px, transparent 2px);
+    background-size: 24px 24px;
+    background-position: 11px 11px;
+}
+
+.obl-page.obl-pattern-morph,
+.obl-pattern-card.obl-pattern-morph {
+    background-color: var(--obl-bg, #f4f6f8);
+    background-image:
+        url("../img/morph.svg"),
+        radial-gradient(color-mix(in srgb, #fff 28%, transparent) 1.05px, transparent 1.25px);
+    background-size: cover, 7px 7px;
+    background-repeat: no-repeat, repeat;
+    background-position: center, 0 0;
+}

@@ -1,0 +1,7 @@
+.obl-theme-dark {
+    --obl-fg: #ffffff;
+    --obl-muted: rgba(255, 255, 255, 0.9);
+    --obl-card: transparent;
+    --obl-border: transparent;
+    --obl-shadow: none;
+}

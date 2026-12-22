@@ -1,0 +1,40 @@
+name: Release plugin
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check plugin version
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          version="$(sed -n 's/^ \* Version: //p' wordpress/wp-content/plugins/open-bio-links/open-bio-links.php | head -n 1)"
+          if [ "$tag" != "$version" ]; then
+            echo "Tag $GITHUB_REF_NAME does not match plugin version $version"
+            exit 1
+          fi
+
+      - name: Build plugin zip
+        run: |
+          mkdir -p dist/open-bio-links
+          rsync -a --delete \
+            --exclude '.git' \
+            wordpress/wp-content/plugins/open-bio-links/ dist/open-bio-links/
+          cd dist
+          zip -r ../open-bio-links.zip open-bio-links
+
+      - name: Create GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: open-bio-links.zip
+          generate_release_notes: true

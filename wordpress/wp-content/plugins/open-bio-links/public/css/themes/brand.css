@@ -1,0 +1,9 @@
+.obl-theme-brand {
+    --obl-card: transparent;
+    --obl-border: transparent;
+    --obl-shadow: none;
+}
+
+.obl-theme-brand .obl-card__name {
+    letter-spacing: 0.01em;
+}
