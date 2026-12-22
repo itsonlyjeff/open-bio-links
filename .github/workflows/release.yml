@@ -18,7 +18,7 @@ jobs:
       - name: Check plugin version
         run: |
           tag="${GITHUB_REF_NAME#v}"
-          version="$(sed -n 's/^ \* Version: //p' wordpress/wp-content/plugins/open-bio-links/open-bio-links.php | head -n 1)"
+          version="$(sed -n 's/^ \* Version: //p' wordpress/wp-content/plugins/open-bio-links/open-bio-links.php | tr -d '\r' | head -n 1)"
           if [ "$tag" != "$version" ]; then
             echo "Tag $GITHUB_REF_NAME does not match plugin version $version"
             exit 1
